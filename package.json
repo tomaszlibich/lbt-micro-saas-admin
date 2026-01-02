@@ -1,0 +1,13 @@
+{
+  "name": "lbt-micro-saas-admin",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "frontend/admin"
+  ],
+  "scripts": {
+    "start:frontend:admin": "npm run start -w frontend/admin"
+  },
+  "type": "module",
+  "dependencies": {}
+}
